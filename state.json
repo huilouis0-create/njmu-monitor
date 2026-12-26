@@ -763,33 +763,33 @@
     "https://dylc.njmu.edu.cn/20747/list.htm": {
       "siteName": "第一临床医学院 - 通知公告",
       "initialized": true,
-      "consecutiveFailures": 0,
+      "consecutiveFailures": 1,
       "alertSent": false,
-      "lastCheckedAt": "2026-12-26T19:35:38.823Z",
+      "lastCheckedAt": "2026-12-26T23:17:15.065Z",
       "lastSuccessAt": "2026-12-26T19:35:38.823Z",
-      "lastFailureAt": "2026-12-24T23:08:52.864Z",
-      "lastError": null
+      "lastFailureAt": "2026-12-26T23:17:15.065Z",
+      "lastError": "第一临床医学院 - 通知公告 连续 3 次抓取失败：ETIMEDOUT: request timeout after 30026ms (limit=30000ms, phase=tcp, host=dylc.njmu.edu.cn)"
     },
     "https://jxglc.njmu.edu.cn/20051/list.htm": {
       "siteName": "教学管理处 - 教学运行",
       "initialized": true,
-      "consecutiveFailures": 0,
+      "consecutiveFailures": 1,
       "alertSent": false,
-      "lastCheckedAt": "2026-12-26T19:35:38.823Z",
+      "lastCheckedAt": "2026-12-26T23:17:15.065Z",
       "lastSuccessAt": "2026-12-26T19:35:38.823Z",
-      "lastFailureAt": "2026-12-24T23:08:52.864Z",
-      "lastError": null
+      "lastFailureAt": "2026-12-26T23:17:15.065Z",
+      "lastError": "教学管理处 - 教学运行 连续 3 次抓取失败：ETIMEDOUT: request timeout after 30027ms (limit=30000ms, phase=tcp, host=jxglc.njmu.edu.cn)"
     },
     "https://yjsy.njmu.edu.cn/tzgg_19149/list.htm": {
       "siteName": "研究生院 - 通知公告",
       "initialized": true,
-      "consecutiveFailures": 0,
+      "consecutiveFailures": 1,
       "alertSent": false,
-      "lastCheckedAt": "2026-12-26T19:35:38.823Z",
+      "lastCheckedAt": "2026-12-26T23:17:15.065Z",
       "lastSuccessAt": "2026-12-26T19:35:38.823Z",
-      "lastFailureAt": "2026-12-24T23:08:52.864Z",
-      "lastError": null
+      "lastFailureAt": "2026-12-26T23:17:15.065Z",
+      "lastError": "研究生院 - 通知公告 连续 3 次抓取失败：ETIMEDOUT: request timeout after 30028ms (limit=30000ms, phase=tcp, host=yjsy.njmu.edu.cn)"
     }
   },
-  "updatedAt": "2026-12-26T19:35:45.976Z"
+  "updatedAt": "2026-12-26T23:19:00.142Z"
 }
